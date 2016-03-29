@@ -3,7 +3,7 @@
 Entity of FileLoader module is located in the global.WebModule.FileLoader.  
 If you want [publish to global namespace](https://github.com/uupaa/WebModule/wiki/WebModule.js#publish-to-global).
 
-> Hash モジュールの実体は、global.WebModule.FileLoader にあります。  
+> FileLoader モジュールの実体は、global.WebModule.FileLoader にあります。  
 > [global 名前空間に直接公開](https://github.com/uupaa/WebModule/wiki/WebModule.js#publish-to-global)する事もできます。その場合は global.FileLoader でもアクセス可能になります。
 
 
