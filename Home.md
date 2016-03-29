@@ -25,6 +25,6 @@ FileLoader.toArrayBuffer(source, function(arrayBuffer) { ... });
 | FileLoader.loadJSON        | URLString            | JSON                  |
 | FileLoader.loadBlob        | URLString            | Blob                  |
 | FileLoader.loadArrayBuffer | URLString            | ArrayBuffer           |
-| FileLoader.toArrayBuffer   | URLString, BlobURLString, <br> Blob, File, TypedArray, ArrayBuffer | ArrayBuffer |
+| FileLoader.toArrayBuffer   | URLString, BlobURLString, <br> Blob, File, <br> TypedArray, ArrayBuffer | ArrayBuffer |
 
 
