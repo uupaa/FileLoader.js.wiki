@@ -21,8 +21,9 @@ If you want [publish to global namespace](https://github.com/uupaa/WebModule/wik
 FileLoader.loadString(**url**:URLString, **readyCallback**:Function, **errorCallback**:Function = null):void は、
 **url** を読み込み、読み込み成功で **readyCallback** をコールバックします。
 
-- readyCallback(**result**:String, **url**:URLString):void を読み込み成功でコールバックします
-- errorCallback(**error**:Error, **url**:URLString):void を読み込み失敗でコールバックします
+- readyCallback(**result**:String, **url**:URLString, **httpStatusCode**:UINT16):void を読み込み成功でコールバックします
+- errorCallback(**error**:Error, **url**:URLString, **httpStatusCode**:UINT16):void を読み込み失敗でコールバックします
+    - httpStatusCode は、読み込み成功で 200系, 失敗で400または500系の [HTTP_STATUS_CODE](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) を返します
 
 ```js
 function testFileLoader_loadString(test, pass, miss) {
@@ -46,8 +47,9 @@ function testFileLoader_loadString(test, pass, miss) {
 FileLoader.loadJSON(**url**:URLString, **readyCallback**:Function, **errorCallback**:Function = null):void は、
 **url** を読み込み、読み込み成功で **readyCallback** をコールバックします。
 
-- readyCallback(**result**:JSON, **url**:URLString):void を読み込み成功でコールバックします
-- errorCallback(**error**:Error, **url**:URLString):void を読み込み失敗でコールバックします
+- readyCallback(**result**:JSON, **url**:URLString, **httpStatusCode**:UINT16):void を読み込み成功でコールバックします
+- errorCallback(**error**:Error, **url**:URLString, **httpStatusCode**:UINT16):void を読み込み失敗でコールバックします
+    - httpStatusCode は、読み込み成功で 200系, 失敗で400または500系の [HTTP_STATUS_CODE](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) を返します
 
 ```js
 function testFileLoader_loadJSON(test, pass, miss) {
@@ -72,8 +74,9 @@ function testFileLoader_loadJSON(test, pass, miss) {
 FileLoader.loadBlob(**url**:URLString, **readyCallback**:Function, **errorCallback**:Function = null):void は、
 **url** を読み込み、読み込み成功で **readyCallback** をコールバックします。
 
-- readyCallback(**result**:Blob, **url**:URLString):void を読み込み成功でコールバックします
-- errorCallback(**error**:Error, **url**:URLString):void を読み込み失敗でコールバックします
+- readyCallback(**result**:Blob, **url**:URLString, **httpStatusCode**:UINT16):void を読み込み成功でコールバックします
+- errorCallback(**error**:Error, **url**:URLString, **httpStatusCode**:UINT16):void を読み込み失敗でコールバックします
+    - httpStatusCode は、読み込み成功で 200系, 失敗で400または500系の [HTTP_STATUS_CODE](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) を返します
 
 ```js
 function testFileLoader_loadBlob(test, pass, miss) {
@@ -106,8 +109,9 @@ Node.js 環境では Blob 型が存在しないため、この関数は利用で
 FileLoader.loadArrayBuffer(**url**:URLString, **readyCallback**:Function, **errorCallback**:Function = null):void は、
 **url** を読み込み、読み込み成功で **readyCallback** をコールバックします。
 
-- readyCallback(**result**:loadArrayBuffer, **url**:URLString):void を読み込み成功でコールバックします
-- errorCallback(**error**:Error, **url**:URLString):void を読み込み失敗でコールバックします
+- readyCallback(**result**:loadArrayBuffer, **url**:URLString, **httpStatusCode**:UINT16):void を読み込み成功でコールバックします
+- errorCallback(**error**:Error, **url**:URLString, **httpStatusCode**:UINT16):void を読み込み失敗でコールバックします
+    - httpStatusCode は、読み込み成功で 200系, 失敗で400または500系の [HTTP_STATUS_CODE](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) を返します
 
 ```js
 function testFileLoader_loadBlob(test, pass, miss) {
@@ -137,6 +141,7 @@ FileLoader.toArrayBuffer(**source**:BlobURLString|URLString|Blob|File|TypedArray
 
 - readyCallback(**result**:ArrayBuffer, **source**:Any):void を読み込み成功でコールバックします
 - errorCallback(**error**:Error, **source**:Any):void を読み込み成功でコールバックします
+    - httpStatusCode は、読み込み成功で 200系, 失敗で400または500系の [HTTP_STATUS_CODE](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) を返します
 
 
 ```js
