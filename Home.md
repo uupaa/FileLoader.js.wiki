@@ -15,7 +15,8 @@ FileLoader.toArrayBuffer は、様々な型のデータをバイナリデータ(
 
 ```js
 var resource = BlobURLString/URLString/Blob/File/TypedArray/ArrayBuffer
-FileLoader.toArrayBuffer(source, function(arrayBuffer) { ... });
+
+FileLoader.toArrayBuffer(resource, function(arrayBuffer) { ... });
 ```
 
 
