@@ -17,3 +17,14 @@ FileLoader.toArrayBuffer は、様々な型のデータをバイナリデータ(
 var resource = BlobURLString/URLString/Blob/File/TypedArray/ArrayBuffer
 FileLoader.toArrayBuffer(source, function(arrayBuffer) { ... });
 ```
+
+
+| FileLoader API             | input                | output                |
+|----------------------------|----------------------|-----------------------|
+| FileLoader.loadString      | URLString            | String                |
+| FileLoader.loadJSON        | URLString            | JSON                  |
+| FileLoader.loadBlob        | URLString            | Blob                  |
+| FileLoader.loadArrayBuffer | URLString            | ArrayBuffer           |
+| FileLoader.toArrayBuffer   | URLString, BlobURLString, <br> Blob, File, TypedArray, ArrayBuffer | ArrayBuffer |
+
+
