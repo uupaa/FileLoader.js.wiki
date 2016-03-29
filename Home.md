@@ -1,7 +1,7 @@
 FileLoader.js は、Browser, Worker, Node.js, NW.js, Electron で利用できるローカル/リモートのファイルの読み込みと変換機能を提供します。
 
 
-FileLoader.loadXxx は、URLを読み込み、String/JSON/Blob/ArrayBuffer を取得します。
+FileLoader.loadXxx はURLで示されたファイルを読み込み、String/JSON/Blob/ArrayBuffer として取得します。
 
 ```js
 // load resource
@@ -11,7 +11,8 @@ FileLoader.loadBlob(URLString, function(blob) { ... });
 FileLoader.loadArrayBuffer(URLString, function(arrayBuffer) { ... });
 ```
 
-FileLoader.toArrayBuffer は、様々な型のデータをバイナリデータ(ArrayBuffer)に変換します。
+FileLoader.toArrayBuffer は様々な型のデータをバイナリデータ(ArrayBuffer)に変換します。  
+resourceがURLStringの場合はファイルを取得し、ArrayBuffer を返します。
 
 ```js
 var resource = BlobURLString/URLString/Blob/File/TypedArray/ArrayBuffer
