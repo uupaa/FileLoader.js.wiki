@@ -6,6 +6,7 @@ FileLoader.loadXxx はURLで示されたファイルを読み込み、String/JSO
 ```js
 // load resource
 FileLoader.loadString(URLString, function(string) { ... });
+FileLoader.loadText(URLString, function(string) { ... }); // FileLoader.loadString の alias です
 FileLoader.loadJSON(URLString, function(json) { ... });
 FileLoader.loadBlob(URLString, function(blob) { ... });
 FileLoader.loadArrayBuffer(URLString, function(arrayBuffer) { ... });
