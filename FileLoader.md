@@ -10,6 +10,7 @@ If you want [publish to global namespace](https://github.com/uupaa/WebModule/wik
 ## API
 
 - [FileLoader.loadString](#fileloaderloadstring) - リソースを文字列として読み込みます
+    - FileLoader.loadText - リソースを文字列として読み込みます(この関数は FileLoader.loadString の alias です)
 - [FileLoader.loadJSON](#fileloaderloadjson) - リソースを JSON Object として読み込みます
 - [FileLoader.loadBlob](#fileloaderloadblob) - リソースを Blob Object として読み込みます
 - [FileLoader.loadArrayBuffer](#fileloaderloadarraybuffer) - リソースを ArrayBuffer として読み込みます
