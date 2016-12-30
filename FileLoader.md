@@ -101,7 +101,7 @@ function testFileLoader_loadBlob(test, pass, miss) {
 }
 ```
 
-Node.js 環境では Blob 型が存在しないため、この関数は利用できません(エラーになります)。
+Node.js 環境では Blob 型が存在しないため、この関数は ArrayBuffer を返します。
 
 
 
