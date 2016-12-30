@@ -28,7 +28,7 @@ FileLoader.toArrayBuffer(resource, function(arrayBuffer) { ... });
 | FileLoader.loadJSON        | URLString            | JSON                  |
 | FileLoader.loadBlob        | URLString            | Blob <br>(Node.js では ArrayBuffer) |
 | FileLoader.loadArrayBuffer | URLString            | ArrayBuffer           |
-| FileLoader.toArrayBuffer   | URLString, BlobURLString, Blob, File, TypedArray, ArrayBuffer | ArrayBuffer |
+| FileLoader.toArrayBuffer   | URLString, BlobURLString, <br>Blob, File, TypedArray, ArrayBuffer | ArrayBuffer |
 
 ## Node.js 
 
